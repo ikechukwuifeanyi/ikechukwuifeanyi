@@ -2,7 +2,7 @@
 
 # Ifeanyi Ikechukwu
 
-**Senior Backend & AI Systems Engineer in Lagos, Nigeria (GMT+1).** I build the systems behind payments, records and AI agents, and I decide where a person has to approve before anything changes.
+**Senior Backend & AI Systems Engineer in Lagos, Nigeria (GMT+1).** I build the systems behind payments, health records and AI agents, and I decide where a person has to approve before anything changes.
 
 I've been paid to write software since 2018. I work in TypeScript, Python and Go. I'm also the founder of [IEXO Technology](https://iexotech.com).
 
@@ -12,34 +12,40 @@ I've been paid to write software since 2018. I work in TypeScript, Python and Go
 
 ## Harmattan
 
-Harmattan checks health records against the FHIR R4 standard and 39 Nigerian rules, and says what is wrong, where, and how to fix it. It also tests the systems that send and store those records: power cuts, repeated uploads, late offline edits.
+[![Harmattan marks the line where a vaccine dose is dated before the child was born, says why, and gives the fix](images/harmattan.png)](https://github.com/ikechukwuifeanyi/harmattan)
 
-![Harmattan checking four records in a terminal: one accepted, one flagged and two rejected, each with the reason and the fix](images/harmattan.png)
+[Harmattan](https://github.com/ikechukwuifeanyi/harmattan) tests health software for Nigeria. It checks records against the FHIR R4 standard and 42 Nigerian rules, and tests how a system copes with power cuts, repeated uploads and late offline edits. Fixed rules decide, never an AI model.
 
-- **Fixed rules decide, never a model.** AI agents can call it through MCP, but they can't change an answer.
-- **It works offline and keeps nothing.** Reports never repeat what a record says.
-- **Every rule can be checked.** Each one names its source and has an invented case that shows it at work.
+**Go, FHIR R4, MCP, Docker**
 
-Go, FHIR R4, MCP, Docker. Open source, Apache 2.0. The first release is being prepared.
+## Really Paid
 
-## Open source
+[![Really Paid on a computer and a phone: money that is confirmed, money still to come, and a short list of what needs an answer](images/really-paid.png)](https://github.com/ikechukwuifeanyi/really-paid)
 
-Merged:
+[Really Paid](https://github.com/ikechukwuifeanyi/really-paid) shows a shop which customer orders are really paid. It joins bank statements, POS and payment companies, counts the same money once, and asks a person when a match isn't clear. It can never move money.
 
-| Project | What I fixed |
-|---|---|
-| [OpenTelemetry Python GenAI](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1405) | The LangChain tracing split a single stop word into separate letters |
-| [mcp-go](https://github.com/mark3labs/mcp-go/pull/1628) | A client waited out the full 30-second timeout when a server closed the stream early |
+**TypeScript, Next.js, PostgreSQL, Docker**
+
+## agent-guard-evals
+
+[![The guard denies a hidden recursive delete, asks about an unknown folder and allows a harmless commit. It missed 4 of 46 unsafe calls against 28 for a blocklist, and interrupted 7 of 24 safe calls against 5](images/agent-guard-evals.png)](https://github.com/ikechukwuifeanyi/agent-guard-evals)
+
+[agent-guard-evals](https://github.com/ikechukwuifeanyi/agent-guard-evals) is a guard for Claude Code that checks what a coding agent is about to do, with 164 labelled cases that measure how often the guard is wrong. The misses are published too.
+
+**Python, Claude Code hooks, evaluation**
+
+## Merged in other projects
+
+- [OpenTelemetry Python GenAI](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1405): the LangChain tracing split a single stop word into separate letters
+- [mcp-go](https://github.com/mark3labs/mcp-go/pull/1628): a client waited out the full 30-second timeout when a server closed the stream early
 
 ## What I work with
 
 - **Languages:** TypeScript, JavaScript, Python, Go, SQL
 - **Backend:** Node.js, Express, FastAPI, REST APIs, webhooks, queues, authentication and permissions
 - **Data:** PostgreSQL, MongoDB, Redis
-- **AI:** AI agents, Model Context Protocol (MCP), tool permissions, human approval, Anthropic and OpenAI APIs, Claude Code
+- **AI:** AI agents, Model Context Protocol (MCP), tool permissions, human approval, evaluation, Anthropic and OpenAI APIs, Claude Code
 - **Front end:** React, Next.js, React Native
 - **Delivery:** Docker, GitHub Actions, AWS
 
-## How I work
-
-I write the design and the rules first, then build with AI coding agents and check the result with tests. I can explain every decision in what I publish.
+I write the design and the rules first, then build with AI coding agents and check the result with tests.
