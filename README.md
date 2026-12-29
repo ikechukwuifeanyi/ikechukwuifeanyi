@@ -12,7 +12,7 @@ I've been paid to write software since 2018. I work in TypeScript, Python and Go
 
 ## Harmattan
 
-[![Harmattan marks the line where a vaccine dose is dated before the child was born, says why, and gives the fix](images/harmattan.png)](https://github.com/ikechukwuifeanyi/harmattan)
+[![Harmattan marks the line where a vaccine dose is dated before the child was born, says why, and gives the fix](images/harmattan-showcase.png)](https://github.com/ikechukwuifeanyi/harmattan)
 
 [Harmattan](https://github.com/ikechukwuifeanyi/harmattan) tests health software for Nigeria. It checks records against the FHIR R4 standard and 42 Nigerian rules, and tests how a system copes with power cuts, repeated uploads and late offline edits. Fixed rules decide, never an AI model.
 
