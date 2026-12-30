@@ -4,7 +4,7 @@
 
 **Senior Backend & AI Systems Engineer in Lagos, Nigeria (GMT+1).** I build the systems behind payments, health records and AI agents, and I decide where a person has to approve before anything changes.
 
-I've been paid to write software since 2018. I work in TypeScript, Python and Go. I'm also the founder of [IEXO Technology](https://iexotech.com).
+I've been paid to write software since 2018. I work in TypeScript, Python and Go. I'm the founder of [IEXO Technology](https://iexotech.com) and technical co-founder of [Hannu](https://www.linkedin.com/company/hannuafrica), a platform where AI agents hire verified people for real-world tasks.
 
 **Open to:** senior backend, platform and applied AI roles, remote or with relocation.
 
@@ -53,7 +53,7 @@ I've been paid to write software since 2018. I work in TypeScript, Python and Go
 - **Languages:** TypeScript, JavaScript, Python, Go, SQL
 - **Backend:** Node.js, Express, FastAPI, REST APIs, webhooks, queues, authentication and permissions
 - **Data:** PostgreSQL, MongoDB, Redis
-- **AI:** AI agents, Model Context Protocol (MCP), tool permissions, human approval, evaluation, Anthropic and OpenAI APIs, Claude Code
+- **AI:** AI agents, retrieval (RAG), Model Context Protocol (MCP), tool permissions, human approval, evaluation, Anthropic and OpenAI APIs, Claude Code
 - **Front end:** React, Next.js, React Native
 - **Delivery:** Docker, GitHub Actions, AWS
 
