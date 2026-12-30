@@ -34,6 +34,14 @@ I've been paid to write software since 2018. I work in TypeScript, Python and Go
 
 **Python, Claude Code hooks, evaluation**
 
+## Kovault demo
+
+[![Kovault on a computer and a phone: the payout partner's reply is lost twice, the same request is sent again, and the supplier is paid once](images/kovault-demo.png)](https://kovault-demo.pages.dev)
+
+[Kovault](https://kovault-demo.pages.dev) is a live demo of paying suppliers in China from Nigeria. Run its tests to lose a partner's reply, refuse a payout or try to steal money, and watch the ledger still balance. It runs in the browser, and all its data is made up.
+
+**TypeScript, React, double-entry ledger, fraud rules**
+
 ## Merged in other projects
 
 - [OpenTelemetry Python GenAI](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1405): the LangChain tracing split a single stop word into separate letters
