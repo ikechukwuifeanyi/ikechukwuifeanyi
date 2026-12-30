@@ -57,4 +57,4 @@ I've been paid to write software since 2018. I work in TypeScript, Python and Go
 - **Front end:** React, Next.js, React Native
 - **Delivery:** Docker, GitHub Actions, AWS
 
-I write the design and the rules first, then build with AI coding agents and check the result with tests.
+I'm comfortable building with AI coding agents such as Claude Code, and I know where their work needs checking.
