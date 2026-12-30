@@ -12,17 +12,17 @@ I've been paid to write software since 2018. I work in TypeScript, Python and Go
 
 ## Harmattan
 
-[![Harmattan marks the line where a vaccine dose is dated before the child was born, says why, and gives the fix](images/harmattan-showcase.png)](https://github.com/ikechukwuifeanyi/harmattan)
+[![Harmattan marks the line where a vaccine dose is dated before the child was born, says why, and gives the fix](images/harmattan-showcase.png)](https://github.com/harmattan-fhir/harmattan)
 
-[Harmattan](https://github.com/ikechukwuifeanyi/harmattan) tests health software for Nigeria. It checks records against the FHIR R4 standard and 42 Nigerian rules, and tests how a system copes with power cuts, repeated uploads and late offline edits. Fixed rules decide, never an AI model.
+[Harmattan](https://github.com/harmattan-fhir/harmattan) tests health software for Nigeria. It checks records against the FHIR R4 standard and 42 Nigerian rules, and tests how a system copes with power cuts, repeated uploads and late offline edits. Fixed rules decide, never an AI model.
 
 **Go, FHIR R4, MCP, Docker**
 
 ## Really Paid
 
-[![Really Paid on a computer and a phone: money that is confirmed, money still to come, and a short list of what needs an answer](images/really-paid.png)](https://github.com/ikechukwuifeanyi/really-paid)
+[![Really Paid on a computer and a phone: money that is confirmed, money still to come, and a short list of what needs an answer](images/really-paid.png)](https://github.com/reallypaid/really-paid)
 
-[Really Paid](https://github.com/ikechukwuifeanyi/really-paid) shows a shop which customer orders are really paid. It joins bank statements, POS and payment companies, counts the same money once, and asks a person when a match isn't clear. It can never move money.
+[Really Paid](https://github.com/reallypaid/really-paid) shows a shop which customer orders are really paid. It joins bank statements, POS and payment companies, counts the same money once, and asks a person when a match isn't clear. It can never move money.
 
 **TypeScript, Next.js, PostgreSQL, Docker**
 
@@ -38,6 +38,7 @@ I've been paid to write software since 2018. I work in TypeScript, Python and Go
 
 - [OpenTelemetry Python GenAI](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1405): the LangChain tracing split a single stop word into separate letters
 - [mcp-go](https://github.com/mark3labs/mcp-go/pull/1628): a client waited out the full 30-second timeout when a server closed the stream early
+- [pg-boss](https://github.com/timgit/pg-boss/pull/1095): a job that had failed for good kept a retry's delay, so retrying it by hand still had to wait
 
 ## What I work with
 
