@@ -9,9 +9,9 @@
 ### Projects
 
 <p>
-<a href="https://github.com/harmattan-fhir/harmattan"><img src="images/harmattan.png" width="420" alt="Harmattan finds mistakes in health records. Go, FHIR R4, MCP"></a>
-<a href="https://github.com/reallypaid/really-paid"><img src="images/really-paid.png" width="420" alt="Really Paid shows which orders are really paid. TypeScript, Next.js, PostgreSQL"></a>
-<a href="https://github.com/ikechukwuifeanyi/agent-guard-evals"><img src="images/agent-guard-evals.png" width="420" alt="agent-guard-evals checks what an AI agent is about to do. Python"></a>
+<a href="https://github.com/harmattan-fhir/harmattan"><img src="images/harmattan-featured.png" width="420" alt="Harmattan finds mistakes in health records. Go, FHIR R4, MCP"></a>
+<a href="https://github.com/reallypaid/really-paid"><img src="images/really-paid-featured.png" width="420" alt="Really Paid shows which orders are really paid. TypeScript, Next.js, PostgreSQL"></a>
+<a href="https://github.com/ikechukwuifeanyi/agent-guard-evals"><img src="images/agent-guard.png" width="420" alt="agent-guard-evals checks what an AI agent is about to do. Python"></a>
 <a href="https://kovault-demo.pages.dev"><img src="images/kovault.png" width="420" alt="Kovault, a live demo of paying suppliers in China from Nigeria. TypeScript, React"></a>
 </p>
 
