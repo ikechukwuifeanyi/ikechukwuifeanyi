@@ -45,6 +45,7 @@ I've been paid to write software since 2018. I work in TypeScript, Python and Go
 ## Merged in other projects
 
 - [OpenTelemetry Python GenAI](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1405): the LangChain tracing split a single stop word into separate letters
+- [Blnk](https://github.com/blnkfinance/blnk/pull/534), a payment ledger: very large amounts were rounded in the messages it sends. A [second fix](https://github.com/blnkfinance/blnk/pull/548) gives a refund its own date, so past balances stay right
 - [mcp-go](https://github.com/mark3labs/mcp-go/pull/1628): a client waited out the full 30-second timeout when a server closed the stream early
 - [pg-boss](https://github.com/timgit/pg-boss/pull/1095): a job that had failed for good kept a retry's delay, so retrying it by hand still had to wait
 
